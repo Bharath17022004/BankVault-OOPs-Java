@@ -66,5 +66,9 @@ public class Bank {
         b.setAccountNO("185214785586");
         System.out.println(b.getAccountNum());
 
+        Transaction t=new Transaction();
+        t.deposit(1000);
+        t.withdraw(1);
+
     }
 }
